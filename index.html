@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Optimizador de Consumo de Gasolina</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <img src="logo-ucompensar.png" alt="Logo Universidad Compensar" class="logo" />
+      <h1>⛽ Optimizador de Consumo de Gasolina</h1>
+      <p class="subtitulo">Proyecto académico de Cálculo Diferencial</p>
+    </div>
+
+    <p class="descripcion">
+      Esta aplicación calcula el consumo y el costo estimado de gasolina
+      según la velocidad del vehículo, usando cálculo diferencial.
+    </p>
+
+    <div class="card">
+      <label for="velocidad">Ingresa la velocidad del vehículo (km/h):</label>
+      <input type="number" id="velocidad" placeholder="Ejemplo: 45" />
+      <button onclick="calcular()">Calcular</button>
+    </div>
+
+    <div class="resultados">
+      <h2>Resultados</h2>
+      <p><strong>Velocidad óptima del modelo:</strong> 30 km/h</p>
+      <p><strong>Función:</strong> C(v) = 0.02v² - 1.2v + 30</p>
+      <p><strong>Costo:</strong> Costo(v) = C(v) × 15073</p>
+
+      <div id="salida"></div>
+    </div>
+
+    <div class="info">
+      <h2>Interpretación matemática</h2>
+      <p>
+        La derivada de la función es:
+        <strong>C'(v) = 0.04v - 1.2</strong>
+      </p>
+      <p>
+        Igualando a cero:
+        <strong>0.04v - 1.2 = 0 → v = 30</strong>
+      </p>
+      <p>
+        Esto indica que la velocidad donde el consumo es mínimo es
+        <strong>30 km/h</strong>.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+<footer class="footer">
+  <div class="footer-contenido">
+    <p><strong>Proyecto académico</strong></p>
+    <p>Optimización del consumo de gasolina mediante cálculo diferencial</p>
+    <p>
+      Cristian Charlot Vargas Rendón · Ingeniería en Software · 
+      Fundación Universitaria Compensar
+    </p>
+    <p>Cálculo Diferencial · 2026</p>
+  </div>
+</footer>
+</html>
